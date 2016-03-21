@@ -1,14 +1,10 @@
 ![](./img/logo_small.png)
 
-<div id="main">
-
-## Identify differential APA usage from RNA-seq alignments
-
 Roar package is downloadable and installable via [Bioconductor](http://www.bioconductor.org/packages/release/bioc/html/roar.html)
 
-<span class="big">Basic usage examples</span>  
+**Basic usage examples**
 
-<pre class="code">$ roarWrapper.R -r condition1.bam -l condition2_rep1.bam,condition2_rep2.bam -a roar.gtf > roar_results </pre>
+`$ roarWrapper.R -r condition1.bam -l condition2_rep1.bam,condition2_rep2.bam -a roar.gtf > roar_results`
 
 Alternative polyadenylation sites annotation files in gtf format based on PolyADB version 2 are available for human (hg19) and mouse (mm9):
 
