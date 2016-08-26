@@ -27,5 +27,6 @@
 * [APASdb single](./results/cfim25)
 * [APASdb single 1/15 of the reads](./results/cfim25_less)
 
-Please note that these tab delimited files are the unfiltered results.
+Please note that these tab delimited files are the unfiltered results. Gene identifiers are entrez genes followed
+by strand (omitted for the multiple analyses) and the APA identifier.
 
