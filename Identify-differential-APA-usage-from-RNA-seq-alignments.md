@@ -17,7 +17,7 @@ We also have gtf based on [APASdb](http://mosas.sysu.edu.cn/utr/) for human (hg1
 
 If you need gtf files for other species you can produce them following the vignette istructions or ask [me](mailto:elena.grassi@unito.it)!
 
-In Bioconductor 3.3 we added to roar the support to work efficiently with genes with multiple APA sites.
+In Bioconductor 3.3 we added to roar the support to work efficiently with multiple APA sites for each gene.
 Annotation files for multiple analyses: human [gtf](./hs_multiple.gtf) based on PolyADB or [the one](./hs_multiple_apas.gtf) based on APASdb. There is also a [mouse gtf](./mm_multiple.gtf) based on PolyADB.
 
 <span class="big">...need help?</span>  
