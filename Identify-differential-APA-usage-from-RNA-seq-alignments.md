@@ -2,7 +2,7 @@
 
 Roar package is downloadable and installable via [Bioconductor](http://www.bioconductor.org/packages/release/bioc/html/roar.html)
 
-**Basic usage examples**
+## Basic usage examples
 
 `$ roarWrapper.R -r condition1.bam -l condition2_rep1.bam,condition2_rep2.bam -a roar.gtf > roar_results`
 
@@ -27,7 +27,5 @@ Note that the APAS coordinates obtained from PolyADB and APASdb where converted 
 *   [APASdb multiple APA annotation file](./hg38_apas_multiple.gtf)
 *   [PolyADB multiple APA annotation file](./hg38_polya_multiple.gtf)
 
-## ...need help?
+### ...need help?
 For any question about Roar feel free to write [me](mailto:elena.grassi@unito.it) (Elena Grassi).
-
-</div>
