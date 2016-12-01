@@ -20,14 +20,14 @@ If you need gtf files for other species you can produce them following the vigne
 In Bioconductor 3.3 we added to roar the support to work efficiently with multiple APA sites for each gene.
 Annotation files for multiple analyses: human [gtf](./hs_multiple.gtf) based on PolyADB or [the one](./hs_multiple_apas.gtf) based on APASdb. There is also a [mouse gtf](./mm_multiple.gtf) based on PolyADB.
 
-<span class="big">hg38 annotation files, refseq version 79</span>
+## hg38 annotation files, refseq version 79
 Note that the APAS coordinates obtained from PolyADB and APASdb where converted to hg38 via liftover.
 *   [APASdb single APA annotation file](./hg38_apas.gtf)
 *   [PolyADB single APA annotation file](./hg38_polya.gtf)
 *   [APASdb multiple APA annotation file](./hg38_apas_multiple.gtf)
 *   [PolyADB multiple APA annotation file](./hg38_polya_multiple.gtf)
 
-<span class="big">...need help?</span>  
+## ...need help?
 For any question about Roar feel free to write [me](mailto:elena.grassi@unito.it) (Elena Grassi).
 
 </div>
