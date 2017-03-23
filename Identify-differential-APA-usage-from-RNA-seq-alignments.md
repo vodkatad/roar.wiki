@@ -4,7 +4,7 @@ Roar package is downloadable and installable via [Bioconductor](http://www.bioco
 
 ## Basic usage examples
 
-`$ roarWrapper.R -r condition1.bam -l condition2_rep1.bam,condition2_rep2.bam -a roar.gtf > roar_results`
+`$ ./roarWrapper.R -t condition1.bam -c condition2_rep1.bam,condition2_rep2.bam -a roar.gtf > roar_results`
 
 Alternative polyadenylation sites annotation files in gtf format based on PolyADB version 2 are available for human (hg19) and mouse (mm9):
 
